@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 
 # Exclude large data files
-openaq_2025_data.csv
+# openaq_2025_data.csv (Commented out to allow pushing the 31MB file to GitHub for Streamlit)
 *.png
 *.pdf
 

@@ -35,6 +35,7 @@ def get_raw_data():
     if os.path.exists("openaq_2025_data.csv"):
         query = """SELECT * FROM read_csv_auto('openaq_2025_data.csv', quote='"')"""
         return duckdb.sql(query).df()
+    st.error("Data file 'openaq_2025_data.csv' not found. Please ensure it is uploaded to the repository.")
     return pd.DataFrame()
 
 raw_data = get_raw_data()
