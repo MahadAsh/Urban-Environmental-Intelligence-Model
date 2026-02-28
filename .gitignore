@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+# Exclude large data files
+openaq_2025_data.csv
+*.png
+*.pdf
+
+# Streamlit/OS specifics
+.streamlit/
+.DS_Store
